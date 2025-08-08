@@ -1,0 +1,20 @@
+# Core deep learning and scientific computing
+tensorflow>=2.10.0
+numpy>=1.21.0
+
+# Sionna - main communications library
+sionna>=0.14.0
+
+# Data handling and serialization
+dataclasses-json>=0.5.7
+
+# Tensor operations and reshaping
+einops>=0.6.0
+
+# Visualization and progress
+matplotlib>=3.5.0
+tqdm>=4.64.0
+
+# Optional: Jupyter for notebooks (if needed)
+# jupyter>=1.0.0
+# ipykernel>=6.0.0
